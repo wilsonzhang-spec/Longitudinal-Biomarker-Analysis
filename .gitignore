@@ -1,0 +1,9 @@
+.Rhistory
+.RData
+.Rproj.user/
+*.rds
+*.RData
+outputs/
+private/
+*.xlsx
+!Synthetic_Longitudinal_43_Variables.xlsx
