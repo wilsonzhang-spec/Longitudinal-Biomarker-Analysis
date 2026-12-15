@@ -1,0 +1,4 @@
+"Model","Total_imputations","Failed_full","Failed_reduced","Singular_full","Singular_reduced","Eligible_for_pooling"
+"M1_RI",50,0,0,0,0,TRUE
+"M2_RS_PRIMARY",50,0,0,0,0,TRUE
+"M3_GEE",50,0,0,0,0,TRUE

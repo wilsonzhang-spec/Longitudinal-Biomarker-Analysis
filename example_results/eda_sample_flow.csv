@@ -1,0 +1,8 @@
+"Item","N"
+"Original rows",2998
+"Original valid IDs",600
+"Exact duplicate rows",0
+"Invalid key rows after deduplication",0
+"Reconciled patient-day rows",2998
+"Patients with valid patient-day records",600
+"Patient-day rows without any numeric marker",0
