@@ -12,13 +12,49 @@ The fixed demonstration workbook contains 600 simulated participants, 2,998 visi
 
 ```mermaid
 flowchart TD
- A[Synthetic workbook] --> B[Data audit and descriptive analysis]
- B --> C[Exploratory longitudinal models and FDR]
- B --> D[Focused PLT and ALB cleaning]
- D --> E[Joint multilevel multiple imputation]
- E --> F[Random-intercept LMM, random-slope LMM, GEE]
- F --> G[Rubin pooling and day 6 vs day 1 contrast]
- G --> H[Observed-data, CAR1 and delta sensitivity analyses]
+    A["Synthetic dataset: 600 participants, 2998 visits"]
+    A --> B["Data audit and quality assessment"]
+
+    B --> C["Exploratory analysis: 38 biomarkers"]
+    C --> C1["Descriptive statistics and missingness"]
+    C --> C2["Baseline correlations and observed trajectories"]
+    C --> C3["Longitudinal screening of 19 biomarkers"]
+    C3 --> C4["Group-by-time interaction and FDR correction"]
+
+    B --> D["Focused PLT and ALB analysis"]
+    D --> E["Log transformation and natural cubic splines"]
+    E --> F["Joint multilevel multiple imputation"]
+    F --> G["Two chains and 50 completed datasets"]
+    G --> H["Imputation integrity checks"]
+
+    H --> I1["M1: Random-intercept LMM"]
+    H --> I2["M2: Random-slope LMM - Primary"]
+    H --> I3["M3: GEE with robust covariance"]
+
+    I1 --> J["Model diagnostics and Rubin pooling"]
+    I2 --> J
+    I3 --> J
+
+    J --> K["Day 6 vs Day 1 contrast"]
+    J --> L["Global interaction tests"]
+
+    D --> M["Observed-data LMM and CAR1"]
+    H --> N["Delta sensitivity analysis"]
+
+    K --> O["Results and robustness assessment"]
+    L --> O
+    M --> O
+    N --> O
+    C4 --> O
+
+    O --> P["Statistical tables and visualization"]
+
+    style A fill:#DCEAF7,stroke:#4575A5,color:#172B4D
+    style C fill:#E2F0E5,stroke:#50865B,color:#172B4D
+    style F fill:#DCEAF7,stroke:#4575A5,color:#172B4D
+    style I2 fill:#DCD5F5,stroke:#7561A8,color:#172B4D
+    style O fill:#FCE8CE,stroke:#BA8944,color:#172B4D
+    style P fill:#E2F0E5,stroke:#50865B,color:#172B4D
 ```
 
 ## Exploratory analysis
